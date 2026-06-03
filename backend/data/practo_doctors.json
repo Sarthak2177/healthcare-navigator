@@ -1,0 +1,40 @@
+[
+  {
+    "source": "apify_doctors",
+    "city": "Nagpur",
+    "specialty": "cardiology",
+    "name": "Dr. Chetan Rathi – Cardiologist & Heart Specialist in Nagpur",
+    "degree": "Verified Practitioner",
+    "experience_years": 20,
+    "consultation_fee": 1200,
+    "rating": 4.9,
+    "recommendation_pct": 98,
+    "recommendation_count": 1049,
+    "hospital": "",
+    "clinic_name": "Dr. Chetan Rathi – Cardiologist & Heart Specialist in Nagpur",
+    "locality": "A wing, 1st floor, Neeti Gaurav Complex, Central Bazar Road, next to Hotel Centre Point, Ramdaspeth, Nagpur, Maharashtra 440010, India",
+    "sub_specialty": "",
+    "profile_url": "https://www.google.com/maps/search/?api=1&query=Dr.%20Chetan%20Rathi%20%E2%80%93%20Cardiologist%20%26%20Heart%20Specialist%20in%20Nagpur&query_place_id=ChIJZ1A-xOvB1DsRfbGPQ1I04Co",
+    "lat": 21.1350278,
+    "lng": 79.0774002
+  },
+  {
+    "source": "apify_doctors",
+    "city": "Nagpur",
+    "specialty": "cardiology",
+    "name": "Dr. Manish Juneja | Best Cardiologist Nagpur | Best Heart Specialist Nagpur",
+    "degree": "Verified Practitioner",
+    "experience_years": 19,
+    "consultation_fee": 1000,
+    "rating": 5,
+    "recommendation_pct": 100,
+    "recommendation_count": 1160,
+    "hospital": "",
+    "clinic_name": "Dr. Manish Juneja | Best Cardiologist Nagpur | Best Heart Specialist Nagpur",
+    "locality": "Rhythm Heart Hospital, Road, opp. Ramkrishna Math Road, adjacent to Kali Mata Temple, Rahate Colony, Dhantoli, Nagpur, Maharashtra 440012, India",
+    "sub_specialty": "",
+    "profile_url": "https://www.google.com/maps/search/?api=1&query=Dr.%20Manish%20Juneja%20%7C%20Best%20Cardiologist%20Nagpur%20%7C%20Best%20Heart%20Specialist%20Nagpur&query_place_id=ChIJTTZG3o_A1DsRz8IlHrCNzoY",
+    "lat": 21.1310029,
+    "lng": 79.0798382
+  }
+]
